@@ -1,0 +1,163 @@
+/* Install Prompt */
+.install-prompt {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  width: calc(100% - 40px);
+  max-width: 400px;
+}
+
+.install-prompt-content {
+  background: white;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.install-icon {
+  flex-shrink: 0;
+}
+
+.install-text {
+  flex: 1;
+  min-width: 150px;
+}
+
+.install-text h4 {
+  margin: 0 0 4px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.install-text p {
+  margin: 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.install-buttons {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+
+.install-btn {
+  flex: 1;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.install-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4);
+}
+
+.dismiss-btn {
+  flex: 1;
+  padding: 10px 20px;
+  background: #f3f4f6;
+  color: #6b7280;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.dismiss-btn:hover {
+  background: #e5e7eb;
+}
+
+/* Offline Alert */
+.offline-alert {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1001;
+  background: #fef3c7;
+  border-bottom: 1px solid #fcd34d;
+}
+
+.offline-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 16px;
+  max-width: 600px;
+  margin: 0 auto;
+  color: #92400e;
+  font-size: 14px;
+}
+
+.offline-content svg {
+  flex-shrink: 0;
+}
+
+.offline-content button {
+  background: none;
+  border: none;
+  color: #92400e;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 0 4px;
+  opacity: 0.7;
+}
+
+.offline-content button:hover {
+  opacity: 1;
+}
+
+/* Offline Status Indicator */
+.offline-indicator {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  background: #ef4444;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  z-index: 999;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+/* Mobile adjustments */
+@media (max-width: 480px) {
+  .install-prompt {
+    bottom: 16px;
+    width: calc(100% - 32px);
+  }
+
+  .install-prompt-content {
+    padding: 14px;
+  }
+
+  .install-buttons {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,147 @@
+/* Bottom Navigation - iOS Glassmorphism Style */
+
+.bottom-navigation {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(40px);
+  -webkit-backdrop-filter: blur(40px);
+  border-top: 0.5px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.06);
+  z-index: 1000;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Mobile-first base */
+.bottom-nav-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 6px 0; /* Mobile-first */
+}
+
+.nav-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px; /* Mobile-first */
+  padding: 6px 8px; /* Mobile-first */
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all 300ms var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1));
+  position: relative;
+  color: #86868b;
+}
+
+.nav-item:hover {
+  color: #1d1d1f;
+}
+
+.nav-item:active {
+  transform: scale(0.92);
+}
+
+.nav-item.active {
+  color: #34C759;
+}
+
+.nav-item.active::after {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 30px;
+  height: 3px;
+  background: #34C759;
+  border-radius: 2px 2px 0 0;
+  animation: navIndicatorIn 400ms var(--spring-bounce, cubic-bezier(0.34, 1.56, 0.64, 1));
+}
+
+@keyframes navIndicatorIn {
+  from {
+    width: 0;
+    opacity: 0;
+  }
+  to {
+    width: 30px;
+    opacity: 1;
+  }
+}
+
+.nav-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  transition: transform 300ms var(--spring-bounce, cubic-bezier(0.34, 1.56, 0.64, 1));
+}
+
+.nav-icon svg {
+  width: 22px; /* Mobile-first */
+  height: 22px; /* Mobile-first */
+  stroke-width: 1.5;
+  transition: stroke-width 200ms ease;
+}
+
+.nav-item.active .nav-icon {
+  transform: scale(1.1) translateY(-2px);
+}
+
+.nav-item.active .nav-icon svg {
+  stroke-width: 2;
+}
+
+.nav-label {
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  transition: font-weight 200ms ease, transform 300ms var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1));
+}
+
+.nav-item.active .nav-label {
+  font-weight: 700;
+  transform: scale(1.02);
+}
+
+/* Note: .nav-label styles moved to updated section above */
+
+/* Add padding to pages to account for bottom navigation */
+.page-with-bottom-nav {
+  padding-bottom: 80px;
+}
+
+/* Larger mobile / Small tablet (481px+) */
+@media (min-width: 481px) {
+  .bottom-nav-container {
+    padding: 10px 0;
+  }
+
+  .nav-item {
+    padding: 10px 12px;
+    gap: 5px;
+  }
+
+  .nav-icon svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* Tablet and larger screens */
+@media (min-width: 768px) {
+  .bottom-navigation {
+    display: none;
+  }
+
+  .page-with-bottom-nav {
+    padding-bottom: 40px;
+  }
+}

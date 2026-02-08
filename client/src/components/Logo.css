@@ -1,0 +1,84 @@
+/* Glassmorphism Logo Styling */
+
+.logo-wrapper {
+  position: relative;
+  display: inline-block;
+  animation: logoFloat 6s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes logoFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+/* Glass container with glassmorphism */
+.logo-glass-container {
+  fill: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(40px);
+  -webkit-backdrop-filter: blur(40px);
+  stroke: rgba(255, 255, 255, 0.3);
+  stroke-width: 1;
+}
+
+/* S shape with pulse animation */
+.logo-s-shape {
+  animation: logoPulse 3s ease-in-out infinite;
+}
+
+@keyframes logoPulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+/* Highlight animation for luminescence */
+.logo-highlight {
+  animation: logoShimmer 2s ease-in-out infinite;
+}
+
+@keyframes logoShimmer {
+  0%, 100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* Center glow pulsing */
+.logo-center-glow {
+  animation: logoGlowPulse 2.5s ease-in-out infinite;
+}
+
+@keyframes logoGlowPulse {
+  0%, 100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+/* Hover effect */
+.logo-wrapper:hover {
+  animation: logoFloat 2s ease-in-out infinite;
+}
+
+.logo-wrapper:hover .logo-s-shape {
+  filter: brightness(1.1);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+  .logo-wrapper {
+    animation: logoFloat 4s ease-in-out infinite;
+  }
+}

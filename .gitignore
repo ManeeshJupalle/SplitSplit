@@ -1,0 +1,19 @@
+node_modules/
+dist/
+build/
+.env
+.DS_Store
+*.log
+.vscode/
+.idea/
+*.sqlite
+database.sqlite
+
+
+# Windows reserved-name artifact
+nul
+**/nul
+
+# Local assistant metadata
+.claude/
+.qodo/

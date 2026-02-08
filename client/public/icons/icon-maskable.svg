@@ -1,0 +1,8 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Maskable icon with safe zone padding (10% on each side = 51.2px) -->
+  <rect width="512" height="512" fill="#6366f1"/>
+  <path d="M256 120C207.4 120 168 159.4 168 208C168 256.6 207.4 296 256 296C304.6 296 344 256.6 344 208C344 159.4 304.6 120 256 120ZM256 274C219.5 274 190 244.5 190 208C190 171.5 219.5 142 256 142C292.5 142 322 171.5 322 208C322 244.5 292.5 274 256 274Z" fill="white"/>
+  <path d="M256 166C231.1 166 211 186.1 211 211C211 235.9 231.1 256 256 256C280.9 256 301 235.9 301 211C301 186.1 280.9 166 256 166Z" fill="white"/>
+  <path d="M176 320H336C350.4 320 362 331.6 362 346V382H150V346C150 331.6 161.6 320 176 320Z" fill="white"/>
+  <path d="M220 200H292M256 166V256" stroke="#6366f1" stroke-width="14" stroke-linecap="round"/>
+</svg>
